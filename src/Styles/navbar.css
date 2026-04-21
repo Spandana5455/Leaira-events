@@ -1,0 +1,198 @@
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+.navbar-wrapper {
+    width: 100%;
+    background-color: #EADBCB;
+    padding: 5px 0;
+   
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.navbar-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 90%;
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 10px 15px;
+    box-sizing: border-box;
+    position: relative;
+    height: 100px;
+}
+
+.navbar-logo-link {
+    display: flex;
+    align-items: center;
+}
+
+.logo-image {
+    height: 90px;
+    width: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    position: relative;
+    left: -60%;
+}
+
+.nav-links-desktop-center {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    margin-left: 216px
+}
+
+.nav-link-item {
+    font-size: 25px;
+    color: #764D0F;
+    font-weight: 500;
+
+    white-space: nowrap;
+    transition: color 0.2s ease;
+}
+
+.nav-link-item:hover {
+    color: #A06D24;
+}
+
+.nav-link-item.active {
+    font-weight: 700;
+}
+
+.book-event-button-desktop {
+    background-color: #764D0F;
+    color: #FFFFFF;
+    width: 230px;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 30px;
+    margin-left: -67px;
+    margin-right: -55px;
+    cursor: pointer;
+    white-space: nowrap;
+
+}
+
+.book-event-button-desktop:hover {
+    background-color: #5d3a0c;
+}
+
+.hamburger-icon {
+    display: none;
+    font-size: 28px;
+    color: #764D0F;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+    z-index: 1100;
+}
+
+.mobile-nav-menu {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: #FFFFFF;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+
+}
+
+.mobile-nav-link-item {
+    width: 100%;
+    text-align: center;
+    padding: 15px 20px;
+    font-size: 18px;
+    color: #764D0F;
+
+    box-sizing: border-box;
+}
+
+.mobile-nav-link-item:last-child {
+    border-bottom: none;
+}
+
+.mobile-nav-link-item:hover,
+.mobile-nav-link-item.active {
+    background-color: #f7f7f7;
+    color: #A06D24;
+}
+
+@media (max-width: 1024px) {
+    .navbar-container {
+        height: 85px;
+        width: 95%;
+    }
+
+    .logo-image {
+        height: 70px;
+        width: 70px;
+    }
+
+    .nav-links-desktop-center {
+        gap: 30px;
+    }
+
+    .nav-link-item {
+        font-size: 18px;
+    }
+
+    .book-event-button-desktop {
+        padding: 12px 25px;
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 880px) {
+
+    .nav-links-desktop-center,
+    .book-event-button-desktop {
+        display: none;
+    }
+
+    .hamburger-icon {
+        display: block;
+    }
+
+    .navbar-container {
+        height: 70px;
+        padding: 0 15px;
+    }
+
+    .logo-image {
+        height: 55px;
+        width: 55px;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar-container {
+        height: 60px;
+        padding: 0 10px;
+    }
+
+    .logo-image {
+       height: 50px;
+        width: 50px;
+        margin-left: 50px;
+    }
+
+    .hamburger-icon {
+        font-size: 24px;
+    }
+
+    .mobile-nav-link-item {
+        font-size: 16px;
+        padding: 12px 15px;
+    }
+}
